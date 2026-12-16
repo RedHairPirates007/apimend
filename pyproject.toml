@@ -12,7 +12,7 @@ requires-python = ">=3.10"
 dependencies = ["pyyaml>=6.0", "tomli>=1.1; python_version < '3.11'"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.5"]
+dev = ["pytest>=9.2.0", "ruff>=0.5"]
 
 [project.scripts]
 apimend = "apimend.cli:main"
